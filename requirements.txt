@@ -1,0 +1,28 @@
+# Core API Framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+websockets>=12.0
+
+# AI and Machine Learning
+langchain>=0.1.0
+langchain-community>=0.0.10
+langchain-huggingface>=0.0.1
+langchain-ollama>=0.1.0
+
+# Vector Database and Embeddings
+faiss-cpu>=1.7.4
+transformers>=4.35.0
+torch>=2.0.0
+sentence-transformers>=2.2.2
+
+# Data Processing
+pydantic>=2.0.0
+numpy>=1.24.0
+
+# HTTP and Security
+httpx>=0.25.0
+python-multipart>=0.0.6
+
+# Optional dependencies
+paramiko>=3.3.0
+python-daemon>=3.0.0

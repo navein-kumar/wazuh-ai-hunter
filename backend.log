@@ -1,0 +1,27 @@
+INFO:     Started server process [31921]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 98] error while attempting to bind on address ('0.0.0.0', 8001): address already in use
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+✅ AI libraries loaded successfully
+🚀 Starting Wazuh AI Backend...
+🔄 Setting up AI system...
+📖 Loading: /root/nginxproxy/wazuh_docker/single-node/wazuh_logs/alerts/alerts.json
+wazuh_docker/single-node/wazuh_logs/alerts/alerts.log
+✅ Loaded 1548 logs total
+📦 Creating embeddings...
+INFO:     127.0.0.1:52424 - "GET /api/health HTTP/1.1" 200 OK
+📄 Processing documents...
+🗂️ Creating vector store...
+INFO:     207.90.244.20:56458 - "GET / HTTP/1.1" 404 Not Found
+INFO:     207.90.244.20:56462 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     connection closed
+INFO:     115.96.7.6:48369 - "WebSocket /ws/chat" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     115.96.7.6:48459 - "WebSocket /ws/chat" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     115.96.7.6:48492 - "WebSocket /ws/chat" [accepted]
+INFO:     connection open
